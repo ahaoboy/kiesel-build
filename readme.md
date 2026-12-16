@@ -1,4 +1,4 @@
-<!-- 2026-12-15 18:00:26 UTC -->
+<!-- 2026-12-16 10:52:03 UTC -->
 
 https://codeberg.org/kiesel-js/kiesel
 
